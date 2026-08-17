@@ -608,7 +608,7 @@ public class CustomBlockData implements PersistentDataContainer {
 
     @Override
     public int getSize() {
-        return pdc.getSize();
+        return pdc.getKeys().size();
     }
 
     @Override
